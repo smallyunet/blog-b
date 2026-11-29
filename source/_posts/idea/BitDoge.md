@@ -3,6 +3,7 @@ title: BitDoge
 date: 2026-01-20 23:47:06
 tags: 
 - 代币
+series: 创意想法合集
 ---
 
 BitDoge 是一个部署在以太坊主网（Chain ID=1）的 ERC-20 代币，按照这样的规则运行：

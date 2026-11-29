@@ -3,6 +3,7 @@ title: Proof of AI Token 消耗量
 date: 2026-08-18 15:47:36
 tags:
 - 代币
+series: 创意想法合集
 ---
 
 突发奇想，假如用 CodeX 里的 Token 消耗量用作某种挖矿的手段，怎么样？
