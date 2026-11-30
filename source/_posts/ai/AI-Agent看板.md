@@ -42,4 +42,4 @@ AI 相对于人类，有优点也有弱点。优点就是效率高，你给它�
 
 <br><br>
 
-<img src="summary.png" width="80%">
+<img src="summary.png?v=b4987c2e2054" width="80%">

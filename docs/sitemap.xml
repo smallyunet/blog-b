@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://b.smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://b.smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/</loc>
     
     <lastmod>2026-11-29</lastmod>
@@ -482,15 +491,6 @@
     <loc>https://b.smallyu.net/2019/01/25/%E5%AE%9E%E4%B9%A00.5%E4%B8%AA%E6%9C%88%E5%A4%8D%E7%9B%98/</loc>
     
     <lastmod>2026-07-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://b.smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/</loc>
-    
-    <lastmod>2026-06-18</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
