@@ -2,6 +2,7 @@
 title: AI Agent 看板
 date: 2026-06-18 21:56:27
 tags: AI
+series: 日常工作中的吐槽合集
 ---
 
 
