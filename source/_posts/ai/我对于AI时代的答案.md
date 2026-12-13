@@ -3,6 +3,7 @@ title: 我对于 AI 时代的答案
 tags: AI
 date: 2025-12-02 15:09:32
 draft_date: 2025-12-02 11:43:41
+series: 对 AI 的吐槽合集
 ---
 
 
