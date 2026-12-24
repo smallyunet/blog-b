@@ -2,7 +2,7 @@
 title: “猜均值的2/3” dApp 游戏设计
 date: 2022-12-27 15:48:46
 tags: dApp
-series: 创意区块链项目想法合集
+series: 创意项目想法合集
 ---
 
 [猜均值的2/3](https://zh.m.wikipedia.org/zh-cn/%E7%8C%9C%E5%9D%87%E5%80%BC%E7%9A%842/3) 是一个经典的博弈游戏，现在把它改造成运行在区块链上的 dApp 游戏，这是游戏的基本规则：
