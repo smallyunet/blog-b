@@ -3,7 +3,7 @@ title: 做 Polymarket 项目踩的坑
 tags: Polymarket
 date: 2026-07-10 19:53:28
 draft_date: 2026-07-10 16:50:16
-series: 预测市场的项目经历合集
+series: 预测市场和套利项目经历
 ---
 
 
